@@ -11,7 +11,7 @@ public class InvalidOrderTest {
     private final DriverBeforeAfterEach extension = new DriverBeforeAfterEach();
 
     @Test
-    public void openMainPage() throws Exception {
+    public void openMainPage() {
         WebDriver driver = extension.getDriver();
         var mainPage = new MainPage(driver);
 

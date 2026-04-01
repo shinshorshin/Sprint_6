@@ -23,7 +23,7 @@ public class OrderTest {
             "page, Комсомольская, завтра, двое суток, черный",
             "TOP, Пионерская, через неделю, трое суток, оба"
     })
-    public void orderFromMainPage(String buttonPosition, String metroStation, String dateOption, String rentalPeriod, String colorOption) throws InterruptedException {
+    public void orderFromMainPage(String buttonPosition, String metroStation, String dateOption, String rentalPeriod, String colorOption) {
         WebDriver driver = extension.getDriver();
         var mainPage = new MainPage(driver);
         var orderPage = new OrderPage(driver);
